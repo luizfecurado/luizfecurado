@@ -22,6 +22,10 @@ Você liberaria um relatório de faturamento se 996 de 1.000 pedidos passassem n
 
 ### [Gestão de estoque](https://github.com/luizfecurado/ProjetoGestaoEstoque)
 
-API REST com FastAPI e PostgreSQL para gerenciar produtos, pedidos e movimentações de estoque. O repositório inclui a modelagem das tabelas e a configuração para rodar com Docker.
+O que acontece se duas pessoas comprarem a última unidade ao mesmo tempo? A API reserva o saldo em uma transação e recusa a segunda compra. Testei esse cenário em SQLite e PostgreSQL. O projeto inclui um painel de reposição e uma demonstração local com 60 pedidos fictícios.
+
+[![Prévia do painel de estoque, vendas e reposição](https://raw.githubusercontent.com/luizfecurado/ProjetoGestaoEstoque/main/painel.svg)](https://github.com/luizfecurado/ProjetoGestaoEstoque)
+
+[![Testes de integração](https://github.com/luizfecurado/ProjetoGestaoEstoque/actions/workflows/testes.yml/badge.svg)](https://github.com/luizfecurado/ProjetoGestaoEstoque/actions/workflows/testes.yml)
 
 **Certificações** · Microsoft Azure Data Fundamentals (DP-900) e Databricks Fundamentals
