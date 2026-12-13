@@ -1,4 +1,4 @@
-[![Luiz Felipe Curado — Data Engineer | Bronze, Silver e Gold](./capa.svg)](https://luizcurado.pages.dev/)
+[![Luiz Felipe Curado — Data Engineer | Bronze, Silver e Gold](./assets/medalhao.svg)](https://luizcurado.pages.dev/)
 
 **[Portfólio interativo](https://luizcurado.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/luiz-felipe-curado/) · [Instagram](https://www.instagram.com/luizfcurado/)**
 
