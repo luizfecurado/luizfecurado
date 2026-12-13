@@ -1,29 +1,27 @@
-## 👋 Olá, sou Luiz Felipe Curado
+[![Luiz Felipe Curado — Data Engineer | Azure Databricks, PySpark e SQL](./capa.svg)](https://luizcurado.pages.dev/)
 
-🎓 Estudante de **Gestão da Informação** na UFG, sou apaixonado por tecnologia e movido por uma curiosidade natural em aprender novas ferramentas e técnicas para resolver problemas e criar soluções inovadoras.
+**[Portfólio](https://luizcurado.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/luiz-felipe-curado/) · [Instagram](https://www.instagram.com/luizfcurado/)**
 
-🚀 Atualmente, estou focado em **dados e desenvolvimento back-end**.
+Sou estagiário de dados no **Grupo Sinova** e curso **Gestão da Informação na UFG**, em Goiânia. Comecei em BI, preparando relatórios financeiros. Hoje desenvolvo os pipelines que levam dados de sistemas de gestão, APIs e planilhas até as tabelas usadas nas análises.
 
-### 💻 Tecnologias que utilizo:
+## Engenharia de dados na prática
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="Pandas" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" title="NumPy" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring Boot" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" width="40" height="40"/>&nbsp;
-</div>
+- **Ingestão** — Integro dados do SAP via OData e orquestro cargas incrementais com Azure Data Factory e Databricks Jobs.
+- **Transformação** — Uso Python, PySpark e SQL no Azure Databricks para tratar registros, validar chaves e atualizar tabelas Delta Lake nas camadas Bronze, Silver e Gold.
+- **Linhagem** — Automatizei o mapeamento de mais de 500 fluxos em cerca de 150 workspaces do Microsoft Fabric. Assim consigo rastrear quais relatórios dependem de cada fonte.
 
----
+## Projetos para explorar
 
-### 📫 Como me encontrar:
+### [Estatísticas do Brasileirão](https://github.com/luizfecurado/Projeto_Futebol)
 
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30"/>](https://www.linkedin.com/in/luiz-felipe-curado/)
-[<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30"/>](https://www.instagram.com/luizfcurado/)
+Automatizei a coleta de dados históricos do Transfermarkt com Python e Selenium. Organizo os resultados em CSV com pandas para comparar classificação, desempenho em casa e fora, artilharia e público por temporada.
 
----
+### [Simulador de qualidade de dados](https://luizcurado.pages.dev/#qualidade)
 
-💡 Sempre em busca de desafios e novas oportunidades para evoluir na área de tecnologia!
+Você liberaria um relatório de faturamento se 996 de 1.000 pedidos passassem nos testes? Na simulação, os quatro restantes têm valores diferentes das notas fiscais. Ajuste o limite de aprovação e veja como uma regra crítica muda a decisão de publicar os dados na Gold.
 
+### [Gestão de estoque](https://github.com/luizfecurado/ProjetoGestaoEstoque)
+
+API REST com FastAPI e PostgreSQL para gerenciar produtos, pedidos e movimentações de estoque. O repositório inclui a modelagem das tabelas e a configuração para rodar com Docker.
+
+**Certificações** · Microsoft Azure Data Fundamentals (DP-900) e Databricks Fundamentals
