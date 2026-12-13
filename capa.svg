@@ -2,7 +2,7 @@
 <defs><linearGradient id="bg"><stop stop-color="#080b12"/><stop offset="1" stop-color="#102447"/></linearGradient></defs>
 <rect width="1024" height="276" rx="20" fill="url(#bg)"/>
 <path d="M555 60H620l60 36H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="595" cy="60" r="3" fill="#699fff"/><path d="M555 86H620l60 24H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="599" cy="86" r="3" fill="#699fff"/><path d="M555 112H620l60 12H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="603" cy="112" r="3" fill="#699fff"/><path d="M555 138H620l60 0H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="607" cy="138" r="3" fill="#699fff"/><path d="M555 164H620l60 -12H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="611" cy="164" r="3" fill="#699fff"/><path d="M555 190H620l60 -24H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="615" cy="190" r="3" fill="#699fff"/><path d="M555 216H620l60 -36H1024" stroke="#447dec" opacity=".3" fill="none"/><circle cx="619" cy="216" r="3" fill="#699fff"/>
-<g transform="translate(686 -3) scale(.78 .55)" stroke-linecap="round" stroke-linejoin="round"><defs>
+<g transform="translate(700 2) scale(.71 .50)" stroke-linecap="round" stroke-linejoin="round"><defs>
 <pattern id="mesh" width="66" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L66 32M0 32L66 0" stroke="#8daeff" opacity=".2" stroke-width=".8"/></pattern>
 <radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="m"><ellipse cx="224" cy="235" rx="275" ry="276" fill="url(#fade)"/></mask>
 <filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
