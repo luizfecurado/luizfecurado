@@ -1,53 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="276" viewBox="0 0 1024 276">
-<defs><linearGradient id="bg"><stop stop-color="#080b12"/><stop offset="1" stop-color="#102447"/></linearGradient></defs>
-<rect width="1024" height="276" rx="20" fill="url(#bg)"/>
-<style>
-@keyframes flow{from{stroke-dashoffset:240}to{stroke-dashoffset:0}}
-@keyframes stage{0%,35%,100%{opacity:.65;transform:translateY(0)}15%{opacity:1;transform:translateY(-6px)}}
-@keyframes pulse{0%,38%,100%{opacity:.45}15%{opacity:1}}
-@media(prefers-reduced-motion:no-preference){
-.stream{animation:flow 4s linear infinite}
-.layer{animation:stage 6s ease-in-out infinite}
-.tag{animation:pulse 6s ease-in-out infinite}
-.silver{animation-delay:-4s}.gold{animation-delay:-2s}}
-</style>
-<path d="M565 66H615Q630 66 642 78L688 125Q702 145 720 145H842" fill="none" stroke="#255196" stroke-width="1.6"/><path d="M565 66H615Q630 66 642 78L688 125Q702 145 720 145H842" fill="none" stroke-width="3" class="stream" stroke-dasharray="8 52" style="animation-delay:-0s;stroke:#7cc7ff"/>
-<path d="M565 102H615Q630 102 642 109L688 134Q702 145 720 145H842" fill="none" stroke="#255196" stroke-width="1.6"/><path d="M565 102H615Q630 102 642 109L688 134Q702 145 720 145H842" fill="none" stroke-width="3" class="stream" stroke-dasharray="8 52" style="animation-delay:-0.37s;stroke:#7cc7ff"/>
-<path d="M565 138H615Q630 138 642 140L688 143Q702 145 720 145H842" fill="none" stroke="#255196" stroke-width="1.6"/><path d="M565 138H615Q630 138 642 140L688 143Q702 145 720 145H842" fill="none" stroke-width="3" class="stream" stroke-dasharray="8 52" style="animation-delay:-0.74s;stroke:#7cc7ff"/>
-<path d="M565 174H615Q630 174 642 171L688 152Q702 145 720 145H842" fill="none" stroke="#255196" stroke-width="1.6"/><path d="M565 174H615Q630 174 642 171L688 152Q702 145 720 145H842" fill="none" stroke-width="3" class="stream" stroke-dasharray="8 52" style="animation-delay:-1.1099999999999999s;stroke:#7cc7ff"/>
-<path d="M565 210H615Q630 210 642 202L688 161Q702 145 720 145H842" fill="none" stroke="#255196" stroke-width="1.6"/><path d="M565 210H615Q630 210 642 202L688 161Q702 145 720 145H842" fill="none" stroke-width="3" class="stream" stroke-dasharray="8 52" style="animation-delay:-1.48s;stroke:#7cc7ff"/>
-<g transform="translate(645 2) scale(.71 .50)" stroke-linecap="round" stroke-linejoin="round"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 366" width="1120" height="366" role="img" aria-labelledby="title desc">
+<title id="title">Luiz Felipe Curado · Data Engineer</title>
+<desc id="desc">Na arquitetura medalhão, os dados percorrem as camadas Bronze, Silver e Gold, da ingestão aos indicadores.</desc>
+<defs>
+<linearGradient id="bg" x2=".95" y2=".55"><stop stop-color="#080e1c"/><stop offset="1" stop-color="#112440"/></linearGradient>
+<linearGradient id="route" gradientUnits="userSpaceOnUse" x1="203" x2="917"><stop stop-color="#f39862"/><stop offset=".5" stop-color="#a9c9f0"/><stop offset="1" stop-color="#ffcc65"/></linearGradient>
+
 <pattern id="mesh" width="66" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L66 32M0 32L66 0" stroke="#8daeff" opacity=".2" stroke-width=".8"/></pattern>
 <radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="m"><ellipse cx="224" cy="235" rx="275" ry="276" fill="url(#fade)"/></mask>
 <filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
 <linearGradient id="edge0"><stop offset="0" stop-color="#572115"/><stop offset="0.04" stop-color="#fe8844"/><stop offset="0.25" stop-color="#7d3116"/><stop offset="0.45" stop-color="#572115"/><stop offset="0.49" stop-color="#ffa368"/><stop offset="0.51" stop-color="#ffcc9c"/><stop offset="0.55" stop-color="#fe8844"/><stop offset="0.8" stop-color="#7d3116"/><stop offset="0.96" stop-color="#572115"/><stop offset="1" stop-color="#ffcc9c"/></linearGradient>
 <linearGradient id="top0" x1=".1" y1=".8" x2=".9" y2=".15"><stop stop-color="#b95422"/><stop offset=".38" stop-color="#ffcc9c"/><stop offset=".63" stop-color="#ffa368"/><stop offset="1" stop-color="#7d3116"/></linearGradient><linearGradient id="edge1"><stop offset="0" stop-color="#36445f"/><stop offset="0.04" stop-color="#c2d7f7"/><stop offset="0.25" stop-color="#475878"/><stop offset="0.45" stop-color="#36445f"/><stop offset="0.49" stop-color="#d5e7ff"/><stop offset="0.51" stop-color="#fff"/><stop offset="0.55" stop-color="#c2d7f7"/><stop offset="0.8" stop-color="#475878"/><stop offset="0.96" stop-color="#36445f"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <linearGradient id="top1" x1=".1" y1=".8" x2=".9" y2=".15"><stop stop-color="#8597b9"/><stop offset=".38" stop-color="#fff"/><stop offset=".63" stop-color="#d5e7ff"/><stop offset="1" stop-color="#475878"/></linearGradient><linearGradient id="edge2"><stop offset="0" stop-color="#754006"/><stop offset="0.04" stop-color="#ffc64a"/><stop offset="0.25" stop-color="#915512"/><stop offset="0.45" stop-color="#754006"/><stop offset="0.49" stop-color="#ffca55"/><stop offset="0.51" stop-color="#fff2a3"/><stop offset="0.55" stop-color="#ffc64a"/><stop offset="0.8" stop-color="#915512"/><stop offset="0.96" stop-color="#754006"/><stop offset="1" stop-color="#fff2a3"/></linearGradient>
-<linearGradient id="top2" x1=".1" y1=".8" x2=".9" y2=".15"><stop stop-color="#eaa420"/><stop offset=".38" stop-color="#fff2a3"/><stop offset=".63" stop-color="#ffca55"/><stop offset="1" stop-color="#915512"/></linearGradient></defs>
-<rect width="590" height="500" fill="url(#mesh)" mask="url(#m)"/>
-<g transform="translate(176 447) scale(.78 .69)"><g class="layer gold">
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 28)" fill="#ffc64a" filter="url(#soft)" opacity=".28"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 31) scale(1.04)" fill="none" stroke="#ffca55" opacity=".42" stroke-width=".9"/>
-<path d="M-160.5 0H160.5V21Q160 27 150 31L20 92Q0 101 -20 92L-150 31Q-160 27 -160.5 21Z" fill="url(#edge2)" stroke="#ffca55" stroke-width=".8"/>
-<path d="M-160 14Q-160 19 -150 24L-20 85Q0 94 20 85L150 24Q160 19 160 14" stroke="#754006" stroke-width="3" fill="none"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" fill="url(#top2)" stroke="#fff2a3" stroke-width="2"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.94)" fill="url(#mesh)" stroke="#754006" stroke-width="1" opacity=".48"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.90)" stroke="#fff2a3" stroke-width="1" fill="none"/>
-<g transform="translate(0 2) scale(1 .74)" stroke="#754006"><path d="M-22 16V3M0 16V-8M22 16V-20" stroke-width="12"/></g>
-<circle cx="92" cy="46" r="2.3" fill="#fff2a3"/><circle cx="103" cy="40.9" r="2.3" fill="#fff2a3"/><circle cx="114" cy="35.8" r="2.3" fill="#fff2a3"/>
-
-</g></g><g transform="translate(176 296) scale(.78 .69)"><g class="layer silver">
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 28)" fill="#c2d7f7" filter="url(#soft)" opacity=".28"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 31) scale(1.04)" fill="none" stroke="#d5e7ff" opacity=".42" stroke-width=".9"/>
-<path d="M-160.5 0H160.5V21Q160 27 150 31L20 92Q0 101 -20 92L-150 31Q-160 27 -160.5 21Z" fill="url(#edge1)" stroke="#d5e7ff" stroke-width=".8"/>
-<path d="M-160 14Q-160 19 -150 24L-20 85Q0 94 20 85L150 24Q160 19 160 14" stroke="#36445f" stroke-width="3" fill="none"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" fill="url(#top1)" stroke="#fff" stroke-width="2"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.94)" fill="url(#mesh)" stroke="#36445f" stroke-width="1" opacity=".48"/>
-<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.90)" stroke="#fff" stroke-width="1" fill="none"/>
-<g transform="translate(0 2) scale(1 .74)" stroke="#36445f"><path d="M-27 0L-7 18 29 -13" fill="none" stroke-width="7"/></g>
-<circle cx="92" cy="46" r="2.3" fill="#fff"/><circle cx="103" cy="40.9" r="2.3" fill="#fff"/><circle cx="114" cy="35.8" r="2.3" fill="#fff"/>
-
-</g></g><g transform="translate(176 145) scale(.78 .69)"><g class="layer bronze">
+<linearGradient id="top2" x1=".1" y1=".8" x2=".9" y2=".15"><stop stop-color="#eaa420"/><stop offset=".38" stop-color="#fff2a3"/><stop offset=".63" stop-color="#ffca55"/><stop offset="1" stop-color="#915512"/></linearGradient>
+</defs><style>
+  text{font-family:'Segoe UI',Arial,sans-serif}
+  .route{stroke-dasharray:12 48;stroke-width:5}
+  @media (prefers-reduced-motion:no-preference){
+    .route{animation:pass 3.6s linear infinite}
+    @keyframes pass{to{stroke-dashoffset:-180}}
+  }
+</style>
+<rect width="1120" height="366" rx="22" fill="url(#bg)"/>
+<rect y="104" width="1120" height="254" fill="url(#mesh)" opacity=".26"/>
+<text x="49" y="73" font-size="53" letter-spacing="-2.3" font-weight="700" fill="#f5f8ff">Luiz Felipe Curado</text>
+<text x="1064" y="68" text-anchor="end" font-size="27" letter-spacing="4" font-weight="600" fill="#96bcff">DATA ENGINEER</text>
+<path d="M52 103H1068" stroke="#7795bb" opacity=".32"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M203 195H917" stroke="url(#route)" opacity=".33" stroke-width="3"/>
+<path class="route" d="M203 195H917" stroke="url(#route)"/>
+<g transform="translate(203 195) scale(.72 .68)">
 <path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 28)" fill="#fe8844" filter="url(#soft)" opacity=".28"/>
 <path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 31) scale(1.04)" fill="none" stroke="#ffa368" opacity=".42" stroke-width=".9"/>
 <path d="M-160.5 0H160.5V21Q160 27 150 31L20 92Q0 101 -20 92L-150 31Q-160 27 -160.5 21Z" fill="url(#edge0)" stroke="#ffa368" stroke-width=".8"/>
@@ -58,14 +39,41 @@
 <g transform="translate(0 2) scale(1 .74)" stroke="#572115"><path d="M-40 -10 0 -29 40 -10 0 9Z M-40 0V7L0 26 40 7V0 M-40 17V24L0 43 40 24V17" fill="none" stroke-width="5.5"/></g>
 <circle cx="92" cy="46" r="2.3" fill="#ffcc9c"/><circle cx="103" cy="40.9" r="2.3" fill="#ffcc9c"/><circle cx="114" cy="35.8" r="2.3" fill="#ffcc9c"/>
 
-</g></g>
 </g>
-<g font-family="Segoe UI,Arial,sans-serif"><path d="M45 63H86" stroke="#508afe" stroke-width="4"/>
-<text x="101" y="71" fill="#8bb6ff" font-size="23" letter-spacing="4" font-weight="600">DATA ENGINEER</text>
-<text x="42" y="151" font-size="59" fill="#f4f7ff" font-weight="700" letter-spacing="-2">Luiz Felipe Curado</text>
-<text x="46" y="211" font-size="26" fill="#c1cde0">Azure Databricks · PySpark · SQL</text></g><g font-family="Arial,sans-serif" font-weight="600" font-size="23">
-<text class="tag" x="883" y="83" fill="#ffac73">Bronze</text>
-<text class="tag silver" x="883" y="158" fill="#d5e7ff">Silver</text>
-<text class="tag gold" x="883" y="233" fill="#ffce63">Gold</text></g></svg>
+<g text-anchor="middle">
+<text x="203" y="302" font-size="32" font-weight="650" fill="#ffb77d">Bronze</text>
+<text x="203" y="336" font-size="24" fill="#bfcee2">Ingestão</text>
+</g>
+<g transform="translate(560 195) scale(.72 .68)">
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 28)" fill="#c2d7f7" filter="url(#soft)" opacity=".28"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 31) scale(1.04)" fill="none" stroke="#d5e7ff" opacity=".42" stroke-width=".9"/>
+<path d="M-160.5 0H160.5V21Q160 27 150 31L20 92Q0 101 -20 92L-150 31Q-160 27 -160.5 21Z" fill="url(#edge1)" stroke="#d5e7ff" stroke-width=".8"/>
+<path d="M-160 14Q-160 19 -150 24L-20 85Q0 94 20 85L150 24Q160 19 160 14" stroke="#36445f" stroke-width="3" fill="none"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" fill="url(#top1)" stroke="#fff" stroke-width="2"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.94)" fill="url(#mesh)" stroke="#36445f" stroke-width="1" opacity=".48"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.90)" stroke="#fff" stroke-width="1" fill="none"/>
+<g transform="translate(0 2) scale(1 .74)" stroke="#36445f"><path d="M-27 0L-7 18 29 -13" fill="none" stroke-width="7"/></g>
+<circle cx="92" cy="46" r="2.3" fill="#fff"/><circle cx="103" cy="40.9" r="2.3" fill="#fff"/><circle cx="114" cy="35.8" r="2.3" fill="#fff"/>
 
+</g>
+<g text-anchor="middle">
+<text x="560" y="302" font-size="32" font-weight="650" fill="#d9e6ff">Silver</text>
+<text x="560" y="336" font-size="24" fill="#bfcee2">Validação</text>
+</g>
+<g transform="translate(917 195) scale(.72 .68)">
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 28)" fill="#ffc64a" filter="url(#soft)" opacity=".28"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="translate(0 31) scale(1.04)" fill="none" stroke="#ffca55" opacity=".42" stroke-width=".9"/>
+<path d="M-160.5 0H160.5V21Q160 27 150 31L20 92Q0 101 -20 92L-150 31Q-160 27 -160.5 21Z" fill="url(#edge2)" stroke="#ffca55" stroke-width=".8"/>
+<path d="M-160 14Q-160 19 -150 24L-20 85Q0 94 20 85L150 24Q160 19 160 14" stroke="#754006" stroke-width="3" fill="none"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" fill="url(#top2)" stroke="#fff2a3" stroke-width="2"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.94)" fill="url(#mesh)" stroke="#754006" stroke-width="1" opacity=".48"/>
+<path d="M-150 -10L-20 -71Q0 -80 20 -71L150 -10Q171 0 150 10L20 71Q0 80 -20 71L-150 10Q-171 0 -150 -10Z" transform="scale(.90)" stroke="#fff2a3" stroke-width="1" fill="none"/>
+<g transform="translate(0 2) scale(1 .74)" stroke="#754006"><path d="M-22 16V3M0 16V-8M22 16V-20" stroke-width="12"/></g>
+<circle cx="92" cy="46" r="2.3" fill="#fff2a3"/><circle cx="103" cy="40.9" r="2.3" fill="#fff2a3"/><circle cx="114" cy="35.8" r="2.3" fill="#fff2a3"/>
 
+</g>
+<g text-anchor="middle">
+<text x="917" y="302" font-size="32" font-weight="650" fill="#ffce66">Gold</text>
+<text x="917" y="336" font-size="24" fill="#bfcee2">Indicadores</text>
+</g>
+</g></svg>
